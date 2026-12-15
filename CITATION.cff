@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated ResObj2 manuscript and original data sources."
+title: "ResObj2: Sequence-derived residue graph benchmarking for intrinsically disordered proteins"
+type: software
+authors:
+  - family-names: Gubbala
+    given-names: S. S. Sharat Chandra
+  - family-names: K
+    given-names: Naresh
+version: 0.1.0

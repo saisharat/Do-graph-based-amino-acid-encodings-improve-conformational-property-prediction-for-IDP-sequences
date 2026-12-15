@@ -1,0 +1,8 @@
+{
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "torch": "2.14.1+cu130",
+  "xgboost": "3.4.1",
+  "numpy": "2.4.6",
+  "device": "cuda",
+  "gpu": "NVIDIA L4"
+}
