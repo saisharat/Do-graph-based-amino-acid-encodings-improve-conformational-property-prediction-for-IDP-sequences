@@ -1,4 +1,4 @@
-# ResObj2 — code availability candidate
+# Do graph-based amino-acid encodings improve conformational-property prediction for intrinsically disordered proteins across natural and synthetic sequences? — code availability section
 
 Source-only repository prepared for the revised Scientific Reports manuscript, from the existing WP12 release candidate, its original scientific modules, and the later executed notebooks retrieved from the project. The manuscript title is undecided. This is an upload staging package, not a published release.
 
